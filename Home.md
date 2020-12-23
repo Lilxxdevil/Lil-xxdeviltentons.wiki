@@ -1,0 +1,2 @@
+Welcome to the Lil-xxdeviltentons wiki! He is
+a funny YouTuber he likes to make people laugh at his videos he loves to be artist singer rapper and a movie actor breakdancing TikTok crater drawer and he loves animals 
